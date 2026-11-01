@@ -1213,41 +1213,6 @@ body.dark .step {
   background: var(--green-mid);
 }
 
-/* ── Floating CTA ─────────────────────────────────────────── */
-.floating-cta {
-  position: fixed;
-  bottom: 1rem;
-  right: 1rem;
-  z-index: 90;
-  border-radius: 999px;
-  background: linear-gradient(135deg, var(--green), var(--green-bright));
-  color: #fff;
-  padding: 0.7rem 1.1rem;
-  font-weight: 700;
-  box-shadow: 0 8px 28px rgba(46, 125, 50, 0.42);
-  display: flex;
-  align-items: center;
-  gap: 0.45rem;
-  font-size: 0.9rem;
-  transition: transform 0.3s, box-shadow 0.3s;
-  animation: pulseSoft 3s ease-in-out infinite;
-}
-
-.floating-cta:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 36px rgba(46, 125, 50, 0.55);
-}
-
-@keyframes pulseSoft {
-  0%,
-  100% {
-    transform: scale(1);
-  }
-  50% {
-    transform: scale(1.035);
-  }
-}
-
 .reveal {
   opacity: 1;
   transform: none;
@@ -1377,11 +1342,6 @@ body.dark .step {
 
   .service-area-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .floating-cta {
-    right: 0.8rem;
-    font-size: 0.85rem;
   }
 
   .ambient-orb--2,
